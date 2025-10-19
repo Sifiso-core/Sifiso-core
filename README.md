@@ -2,7 +2,7 @@
 <div align="center">
 
 # Hi 👋, I'm Sifiso  
-### Backend Developer | Aspiring Cloud And DevOps Engineer  
+### Backend Developer Who dabbles in frontend-end sometimes but definitely an aspiring Cloud And DevOps Engineer  
 
 </div>
 
@@ -10,7 +10,7 @@
 
 Hey there, I’m Sifiso, a Software Development student with a passion for building clean, efficient, and secure backend systems. I enjoy solving real-world problems with code and constantly pushing myself to learn new technologies.
 
-I’ve spent a lot of time in the .NET ecosystem, working with ASP.NET Core, Entity Framework Core, Dapper, and PostgreSQL to build clean, maintainable REST APIs. I’m currently diving deeper into the security side of things and learning how to securely integrate 3rd-party APIs and identity providers.
+I’ve spent a lot of time in the .NET ecosystem, working with ASP.NET Core, Entity Framework Core, Dapper, and PostgreSQL to build clean, maintainable REST APIs. I'm currently diving deeper into application security, focusing on how to securely integrate 3rd-party $\text{APIs}$ and identity providers.
 
 When I’m not coding, I’m probably tweaking a Phaseplant patch, reading about system design or digital signal processing and maybe reading through engineering blogs from companies such as Shopify,AWS,Spotify,Netflix...</h5>
 
