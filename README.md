@@ -1,35 +1,108 @@
+<h1 align="center">Hi 👋, I'm Sifiso</h1>
+<h3 align="center">Backend Software Developer | Software Architecture Enthusiast | .NET Devotee</h3>
 
-<div align="center">
-
-# Hi 👋, I'm Sifiso  
-### Backend Developer Who dabbles in frontend-end sometimes but definitely an aspiring Cloud And DevOps Engineer  
-
-</div>
-
-<h5 align="center"> About Me
-
-Hey there, I’m Sifiso, a Software Development student with a passion for building clean, efficient, and secure backend systems. I enjoy solving real-world problems with code and constantly pushing myself to learn new technologies.
-
-I’ve spent a lot of time in the .NET ecosystem, working with ASP.NET Core, Entity Framework Core, Dapper, and PostgreSQL to build clean, maintainable REST APIs. I'm currently diving deeper into application security, focusing on how to securely integrate 3rd-party $\text{APIs}$ and identity providers.
-
-When I’m not coding, I’m probably tweaking a Phaseplant patch, reading about system design or digital signal processing and maybe reading through engineering blogs from companies such as Shopify,AWS,Spotify,Netflix...</h5>
-
-
-## 🌱 Current Focus
-- Deepening my understanding of backend architectures and distributed systems
-- 3rd party Api intergration
-- Learning .Net SignalR for real-time systems
-- Building skills in CI/CD and cloud deployments
-- Learning Digital Signal Processing
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-  <a href="mailto:Sifisodlamini123p@gmail.com"><img src="https://img.shields.io/badge/Email-blue?style=flat&logo=gmail&logoColor=white" /></a>
-  <a href="https://www.instagram.com/yourhandle"><img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?style=flat&logo=instagram&logoColor=white" /></a>
+<p align="center">
+  <img src="https://img.shields.io/badge/Location-South%20Africa-blue?style=for-the-badge&logo=openstreetmap&logoColor=white" />
+  <img src="https://img.shields.io/badge/C%23-%23239120.svg?style=for-the-badge&logo=c-sharp&logoColor=white" />
+  <img src="https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white" />
 </p>
 
+---
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://azure.microsoft.com/en-in/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="azure" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://dotnet.microsoft.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original-wordmark.svg" alt="dotnet" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://golang.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original.svg" alt="go" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.rabbitmq.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/rabbitmq/rabbitmq-icon.svg" alt="rabbitMQ" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://redis.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" alt="redis" width="40" height="40"/> </a> <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+### About Me
+
+I am a **Backend Software Developer** based in South Africa, focused on building **scalable, maintainable, and performance-conscious systems**.  
+I work primarily in the **C# / .NET ecosystem**, with a strong interest in **software architecture, system design, and distributed systems**.
 
 
+| **Focus Area** | **Currently Exploring** |
+| :--- | :--- |
+| 🔭 **Working On** | Architecting Modular Monoliths & Cloud-native development |
+| 🌱 **Learning** | Distributed Systems, Asynchronous Messaging, Real-Time systems with SignalR |
+| 🎹 **Interests** | Designing custom patches in **Phase Plant** (Synthesis) |
+
+---
+
+### Architecture & System Design Interests
+
+- Modular Monoliths (feature-first, vertical slice approach)
+- Event-driven communication & domain events
+- Clean Architecture & pragmatic DDD
+- Distributed systems fundamentals
+- Asynchronous processing & eventual consistency
+- Performance optimization in data-heavy APIs
+
+---
+
+### Tech Stack
+
+<table align="center">
+  <tr>
+    <td align="center" width="33%">
+      <strong>Core Backend</strong><br><br>
+      <img src="https://skillicons.dev/icons?i=cs,dotnet,postgres,redis" />
+      <br><br>
+    </td>
+    <td align="center" width="33%">
+      <strong>DevOps & Messaging</strong><br><br>
+      <img src="https://skillicons.dev/icons?i=azure,docker,rabbitmq,git,terraform,postman" />
+      <br><br>
+    </td>
+    <td align="center" width="33%">
+      <strong>Frontend Foundation</strong><br><br>
+      <img src="https://skillicons.dev/icons?i=js,ts,html,css,react" />
+      <br><br>      
+    </td>
+  </tr>
+</table>
+
+---
+
+### Messaging, APIs & Security
+
+- RESTful API design with ASP.NET Core
+- JWT authentication
+- Role-based & policy-based authorization
+- Background processing with hosted services
+- RabbitMQ (queues, pub/sub, async workflows)
+- Redis caching (cache-aside pattern)
+- Basic OAuth2 / OpenID Connect knowledge (in progress)
+
+---
+
+### How I Think About Code
+
+- Start with the **domain**, not the database
+- Prefer **simple, clear designs** before distributed complexity
+- Optimize only after measuring
+- Make architectural decisions explicit (and reversible)
+
+---
+
+###  Currently Building / Next Focus
+
+- Event-driven workflows in modular monoliths
+- Improving observability (logging, tracing, metrics)
+- Deeper exploration of distributed system patterns
+- Sharpening system design fundamentals for backend roles
+- Real-Time sytems using SignalR
+
+---
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=nord&hide_border=true" />
+</p>
+
+---
+
+### Let's Connect
+
+<p align="center">
+  <a href="mailto:Sifisodlamini123p@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=auto&height=100&section=footer" width="100%" />
+</p>
