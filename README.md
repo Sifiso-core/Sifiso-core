@@ -67,16 +67,7 @@ I work primarily in the **C# / .NET ecosystem**, with a strong interest in **sof
 - RabbitMQ (queues, pub/sub, async workflows)
 - Redis caching (cache-aside pattern)
 - Basic OAuth2 / OpenID Connect knowledge (in progress)
-
----
-
-### How I Think About Code
-
-- Start with the **domain**, not the database
-- Prefer **simple, clear designs** before distributed complexity
-- Optimize only after measuring
-- Make architectural decisions explicit (and reversible)
-
+  
 ---
 
 ###  Currently Building / Next Focus
@@ -89,11 +80,6 @@ I work primarily in the **C# / .NET ecosystem**, with a strong interest in **sof
 
 ---
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=nord&hide_border=true" />
-</p>
-
----
 
 ### Let's Connect
 
